@@ -24,8 +24,8 @@ fork is based on, and `N` counts fork releases on that base (restart at 1 after 
 upstream version).
 
 ```sh
-git tag v0.1.15-luca.1
-git push origin v0.1.15-luca.1
+git tag v0.1.16-luca.1
+git push origin v0.1.16-luca.1
 ```
 
 `.github/workflows/fork-release.yml` builds the Windows x64 installer on GitHub Actions and
